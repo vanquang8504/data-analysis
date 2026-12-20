@@ -1,0 +1,9 @@
+openai>=1.40
+anthropic>=0.40
+openpyxl>=3.1
+python-dotenv>=1.0
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+jieba>=0.42  # gắn nhãn địa danh (tùy chọn nhưng nên cài)
+opencc-python-reimplemented>=0.1.7  # (tùy chọn) so câu trích phồn thể / giản thể

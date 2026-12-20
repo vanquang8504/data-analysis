@@ -1,0 +1,383 @@
+{
+ "_ghi_chu": "Nhãn loại cho mọi tên chuẩn trong gazetteer.json, gắn MỘT LẦN cho cả bộ dữ liệu (không theo bài). thanh_pho / diem_den_rieng: luôn là điểm riêng trong lộ trình. diem_tham_quan: code gộp vào 'thuoc' (nếu ghi) hoặc vào điểm đứng trước. Tên KHÔNG có trong gazetteer (mã N) thì xét theo 'tu_khoa_tham_quan' (từ đầu tên) và 'diem_den_rieng_ngoai' (danh sách điểm đến riêng không có trong gazetteer).",
+ "ten_chuan": {
+  "Angkor (Campuchia)": {
+   "loai": "diem_den_rieng"
+  },
+  "Bangkok": {
+   "loai": "thanh_pho"
+  },
+  "Bắc Hải": {
+   "loai": "thanh_pho"
+  },
+  "Bắc Kinh": {
+   "loai": "thanh_pho"
+  },
+  "Bằng Tường (Quảng Tây)": {
+   "loai": "thanh_pho"
+  },
+  "Cam Ranh (Khánh Hòa)": {
+   "loai": "thanh_pho"
+  },
+  "Chiang Mai (Thái Lan)": {
+   "loai": "thanh_pho"
+  },
+  "Chu Châu": {
+   "loai": "thanh_pho"
+  },
+  "Châu Hải": {
+   "loai": "thanh_pho"
+  },
+  "Châu Đốc (An Giang)": {
+   "loai": "thanh_pho"
+  },
+  "Cáp Nhĩ Tân": {
+   "loai": "thanh_pho"
+  },
+  "Cát Bà (Hải Phòng)": {
+   "loai": "thanh_pho"
+  },
+  "Côn Minh": {
+   "loai": "thanh_pho"
+  },
+  "Côn Đảo (Bà Rịa – Vũng Tàu)": {
+   "loai": "thanh_pho"
+  },
+  "Cù Lao Chàm (Quảng Nam)": {
+   "loai": "diem_den_rieng"
+  },
+  "Cảnh Hồng (Vân Nam)": {
+   "loai": "thanh_pho"
+  },
+  "Cần Thơ": {
+   "loai": "thanh_pho"
+  },
+  "Hohhot": {
+   "loai": "thanh_pho"
+  },
+  "Huế (Thừa Thiên Huế)": {
+   "loai": "thanh_pho"
+  },
+  "Hà Giang": {
+   "loai": "thanh_pho"
+  },
+  "Hà Khẩu (Vân Nam)": {
+   "loai": "thanh_pho"
+  },
+  "Hà Nội": {
+   "loai": "thanh_pho"
+  },
+  "Hàng Châu": {
+   "loai": "thanh_pho"
+  },
+  "Hành Thủy": {
+   "loai": "thanh_pho"
+  },
+  "Hạ Long (Quảng Ninh)": {
+   "loai": "thanh_pho"
+  },
+  "Hạ Môn": {
+   "loai": "thanh_pho"
+  },
+  "Hải Khẩu": {
+   "loai": "thanh_pho"
+  },
+  "Hải Phòng": {
+   "loai": "thanh_pho"
+  },
+  "Hồng Kông": {
+   "loai": "thanh_pho"
+  },
+  "Hội An (Quảng Nam)": {
+   "loai": "thanh_pho"
+  },
+  "Hợp Phì": {
+   "loai": "thanh_pho"
+  },
+  "Hữu Nghị Quan (Lạng Sơn)": {
+   "loai": "thanh_pho"
+  },
+  "Kuala Lumpur": {
+   "loai": "thanh_pho"
+  },
+  "Lan Châu": {
+   "loai": "thanh_pho"
+  },
+  "Liễu Châu": {
+   "loai": "thanh_pho"
+  },
+  "Luang Prabang (Lào)": {
+   "loai": "thanh_pho"
+  },
+  "Lào Cai": {
+   "loai": "thanh_pho"
+  },
+  "Lăng Cô (Thừa Thiên Huế)": {
+   "loai": "diem_tham_quan",
+   "thuoc": null
+  },
+  "Lạng Sơn": {
+   "loai": "thanh_pho"
+  },
+  "Macau": {
+   "loai": "thanh_pho"
+  },
+  "Móng Cái (Quảng Ninh)": {
+   "loai": "thanh_pho"
+  },
+  "Mũi Né (Bình Thuận)": {
+   "loai": "thanh_pho"
+  },
+  "Mỹ Sơn (Quảng Nam)": {
+   "loai": "diem_den_rieng"
+  },
+  "Mỹ Tho (Tiền Giang)": {
+   "loai": "thanh_pho"
+  },
+  "Nam Kinh": {
+   "loai": "thanh_pho"
+  },
+  "Nam Ninh": {
+   "loai": "thanh_pho"
+  },
+  "Nam Xương": {
+   "loai": "thanh_pho"
+  },
+  "Nghĩa Ô": {
+   "loai": "thanh_pho"
+  },
+  "Nguyên Dương (Vân Nam)": {
+   "loai": "thanh_pho"
+  },
+  "Nha Trang (Khánh Hòa)": {
+   "loai": "thanh_pho"
+  },
+  "Ninh Ba": {
+   "loai": "thanh_pho"
+  },
+  "Ninh Bình": {
+   "loai": "thanh_pho"
+  },
+  "Phan Rang (Ninh Thuận)": {
+   "loai": "thanh_pho"
+  },
+  "Phan Thiết (Bình Thuận)": {
+   "loai": "thanh_pho"
+  },
+  "Phnom Penh (Campuchia)": {
+   "loai": "thanh_pho"
+  },
+  "Phong Nha (Quảng Bình)": {
+   "loai": "diem_tham_quan",
+   "thuoc": null
+  },
+  "Phòng Thành Cảng": {
+   "loai": "thanh_pho"
+  },
+  "Phú Quốc (Kiên Giang)": {
+   "loai": "thanh_pho"
+  },
+  "Phúc Châu": {
+   "loai": "thanh_pho"
+  },
+  "Phật Sơn": {
+   "loai": "thanh_pho"
+  },
+  "Quy Nhơn (Bình Định)": {
+   "loai": "thanh_pho"
+  },
+  "Quý Dương": {
+   "loai": "thanh_pho"
+  },
+  "Quảng Châu": {
+   "loai": "thanh_pho"
+  },
+  "Quế Lâm": {
+   "loai": "thanh_pho"
+  },
+  "Sa Pa (Lào Cai)": {
+   "loai": "thanh_pho"
+  },
+  "Seoul": {
+   "loai": "thanh_pho"
+  },
+  "Siem Reap (Campuchia)": {
+   "loai": "thanh_pho"
+  },
+  "Singapore": {
+   "loai": "thanh_pho"
+  },
+  "Sán Đầu": {
+   "loai": "thanh_pho"
+  },
+  "TP. Hồ Chí Minh": {
+   "loai": "thanh_pho"
+  },
+  "Tam Cốc (Ninh Bình)": {
+   "loai": "diem_tham_quan",
+   "thuoc": "Ninh Bình"
+  },
+  "Tam Á": {
+   "loai": "thanh_pho"
+  },
+  "Thanh Viễn": {
+   "loai": "thanh_pho"
+  },
+  "Thanh Đảo": {
+   "loai": "thanh_pho"
+  },
+  "Thiên Tân": {
+   "loai": "thanh_pho"
+  },
+  "Thành Đô": {
+   "loai": "thanh_pho"
+  },
+  "Thái Nguyên (Trung Quốc)": {
+   "loai": "thanh_pho"
+  },
+  "Thâm Quyến": {
+   "loai": "thanh_pho"
+  },
+  "Thượng Hải": {
+   "loai": "thanh_pho"
+  },
+  "Thạch Gia Trang": {
+   "loai": "thanh_pho"
+  },
+  "Thẩm Dương": {
+   "loai": "thanh_pho"
+  },
+  "Tokyo": {
+   "loai": "thanh_pho"
+  },
+  "Tràng An (Ninh Bình)": {
+   "loai": "diem_tham_quan",
+   "thuoc": "Ninh Bình"
+  },
+  "Trùng Khánh": {
+   "loai": "thanh_pho"
+  },
+  "Trường Sa (Hồ Nam)": {
+   "loai": "thanh_pho"
+  },
+  "Trường Xuân": {
+   "loai": "thanh_pho"
+  },
+  "Trịnh Châu": {
+   "loai": "thanh_pho"
+  },
+  "Tây An": {
+   "loai": "thanh_pho"
+  },
+  "Tô Châu": {
+   "loai": "thanh_pho"
+  },
+  "Tế Nam": {
+   "loai": "thanh_pho"
+  },
+  "Urumqi": {
+   "loai": "thanh_pho"
+  },
+  "Viêng Chăn (Lào)": {
+   "loai": "thanh_pho"
+  },
+  "Vô Tích": {
+   "loai": "thanh_pho"
+  },
+  "Vĩnh Long": {
+   "loai": "thanh_pho"
+  },
+  "Vũ Hán": {
+   "loai": "thanh_pho"
+  },
+  "Vũng Tàu (Bà Rịa – Vũng Tàu)": {
+   "loai": "thanh_pho"
+  },
+  "Vịnh Hạ Long (Quảng Ninh)": {
+   "loai": "diem_den_rieng"
+  },
+  "Ôn Châu": {
+   "loai": "thanh_pho"
+  },
+  "Đà Lạt (Lâm Đồng)": {
+   "loai": "thanh_pho"
+  },
+  "Đà Nẵng": {
+   "loai": "thanh_pho"
+  },
+  "Đài Bắc": {
+   "loai": "thanh_pho"
+  },
+  "Đông Hưng": {
+   "loai": "thanh_pho"
+  },
+  "Đông Quản": {
+   "loai": "thanh_pho"
+  },
+  "Đại Liên": {
+   "loai": "thanh_pho"
+  },
+  "Đại Lý (Vân Nam)": {
+   "loai": "thanh_pho"
+  },
+  "Đồng Hới (Quảng Bình)": {
+   "loai": "thanh_pho"
+  }
+ },
+ "diem_den_rieng_ngoai": [
+  "Vịnh Lan Hạ",
+  "Vịnh Bái Tử Long",
+  "Côn Đảo",
+  "Phú Quý",
+  "Lý Sơn",
+  "Cô Tô",
+  "Bình Liêu",
+  "Tam Đảo",
+  "Mộc Châu"
+ ],
+ "tu_khoa_tham_quan": [
+  "đèo",
+  "thác",
+  "hang",
+  "động",
+  "chùa",
+  "đền",
+  "lăng",
+  "địa đạo",
+  "vườn quốc gia",
+  "đồi cát",
+  "cồn cát",
+  "bãi",
+  "khu du lịch",
+  "khu di tích",
+  "cố đô",
+  "núi",
+  "suối",
+  "chợ",
+  "nhà thờ",
+  "bảo tàng",
+  "hồ",
+  "đảo",
+  "vịnh",
+  "làng",
+  "công viên",
+  "cầu",
+  "phố đi bộ",
+  "tháp",
+  "thành cổ",
+  "hoàng thành",
+  "đồi",
+  "rừng",
+  "sông",
+  "biển"
+ ],
+ "tu_khoa_tham_quan_trong_ten": [
+  "hills",
+  "sun world",
+  "vinwonders",
+  "vinpearl land",
+  "safari",
+  "resort",
+  "cáp treo"
+ ]
+}

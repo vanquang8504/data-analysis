@@ -1,0 +1,11 @@
+# Không bao giờ đưa API key lên GitHub
+.env
+
+# Môi trường ảo và file tạm của Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Kết quả các lần chạy (nặng, sinh lại được)
+outputs/runs/
