@@ -8,4 +8,4 @@ __pycache__/
 *.pyc
 
 # Kết quả các lần chạy (nặng, sinh lại được)
-outputs/runs/
+outputs/
